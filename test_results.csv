@@ -1,0 +1,162 @@
+TestName,Status,Message,Timestamp
+KLU Login Test,FAIL,Expected condition failed: waiting for url to contain "dashboard". Current url: "https://lms.kluniversity.in/my/" (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.76, chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a..., userDataDir: C:\Users\Anama\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53973}, goog:processID: 23912, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53973/devtoo..., se:cdpVersion: 145.0.7632.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f4edcd247718d359825cea109fa80f7c,2026-02-22T00:38:20.011771900
+KLU Login Test,PASS,Login successful,2026-02-22T00:41:37.972773700
+TC_001,KLU Login Test,PASS,Login successful,2026-02-22T00:44:42.062776500
+TC_001,KLU Login Test,PASS,Login successful,2026-02-22T00:45:28.628515100
+TC_002,Superset Login Test,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1ebd54f55fd7cbca5f769477f7b68bdf; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:54853}; goog:processID: 6040; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:54853/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 1ebd54f55fd7cbca5f769477f7b68bdf | Screenshot: screenshots/superset_login_failure.png,2026-02-22T00:51:54.803266600
+TC_002,Superset Login Test,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [93bfdf9de21d723d0c319f996b88be7a; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:60616}; goog:processID: 8452; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:60616/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 93bfdf9de21d723d0c319f996b88be7a | Screenshot: screenshots/superset_login_failure.png,2026-02-22T00:53:27.006092300
+TC_001,Valid Login,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f1fced263c2505fbf1f8beae1512de6c; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:61871}; goog:processID: 28728; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:61871/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f1fced263c2505fbf1f8beae1512de6c | Screenshot: screenshots/TC_001_failure.png,2026-02-22T00:56:27.993725500
+TC_002,Invalid Password,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f1fced263c2505fbf1f8beae1512de6c; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:61871}; goog:processID: 28728; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:61871/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f1fced263c2505fbf1f8beae1512de6c | Screenshot: screenshots/TC_002_failure.png,2026-02-22T00:56:29.595933500
+TC_003,Invalid Email,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f1fced263c2505fbf1f8beae1512de6c; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:61871}; goog:processID: 28728; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:61871/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f1fced263c2505fbf1f8beae1512de6c | Screenshot: screenshots/TC_003_failure.png,2026-02-22T00:56:31.136288600
+TC_004,Empty Fields,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f1fced263c2505fbf1f8beae1512de6c; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:61871}; goog:processID: 28728; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:61871/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f1fced263c2505fbf1f8beae1512de6c | Screenshot: screenshots/TC_004_failure.png,2026-02-22T00:56:32.358905800
+TC_005,Only Password,FAIL,no such element: Unable to locate element: {"method":"xpath";"selector":"//button[contains(text();'Login') or contains(text();'Sign in')]"}
+  (Session info: chrome=145.0.7632.76)
+For documentation on this error; please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f1fced263c2505fbf1f8beae1512de6c; findElement {using=xpath; value=//button[contains(text();'Login') or contains(text();'Sign in')]}]
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:61871}; goog:processID: 28728; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:61871/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f1fced263c2505fbf1f8beae1512de6c | Screenshot: screenshots/TC_005_failure.png,2026-02-22T00:56:33.691486400
+TC_001,Valid Login,PASS,Login successful,2026-02-22T01:03:24.642592600
+TC_002,Invalid Password,FAIL,Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:58325}; goog:processID: 16400; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:58325/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f3031bd1761d3e14030dfac8feff2ccf | Screenshot: screenshots/TC_002.png,2026-02-22T01:03:42.357460600
+TC_003,Invalid Username,FAIL,Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:58325}; goog:processID: 16400; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:58325/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f3031bd1761d3e14030dfac8feff2ccf | Screenshot: screenshots/TC_003.png,2026-02-22T01:03:59.678694400
+TC_004,Empty Fields,FAIL,Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:58325}; goog:processID: 16400; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:58325/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f3031bd1761d3e14030dfac8feff2ccf | Screenshot: screenshots/TC_004.png,2026-02-22T01:04:16.745868200
+TC_005,Only Username,FAIL,Expected condition failed: waiting for visibility of element located by By.name: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:58325}; goog:processID: 16400; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:58325/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: f3031bd1761d3e14030dfac8feff2ccf | Screenshot: screenshots/TC_005.png,2026-02-22T01:04:33.386828900
+TC_001,Valid Login,PASS,Login successful,2026-02-22T01:08:16.081876400
+TC_002,Invalid Password,PASS,Validation working: Invalid credentials,2026-02-22T01:08:24.720886100
+TC_003,Invalid Username,PASS,Validation working: Invalid credentials,2026-02-22T01:08:28.880045600
+TC_004,Empty Fields,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:52359}; goog:processID: 30840; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:52359/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: be87a2eaefc0b9a8b29031a701cdc75e | Screenshot: screenshots/TC_004.png,2026-02-22T01:08:47.190459700
+TC_005,Only Username,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:52359}; goog:processID: 30840; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:52359/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: be87a2eaefc0b9a8b29031a701cdc75e | Screenshot: screenshots/TC_005.png,2026-02-22T01:09:06.284035200
+TC_006,Special Characters,PASS,Validation working: Invalid credentials,2026-02-22T01:09:13.325293400
+TC_001,Valid Login,PASS,Login successful,2026-02-22T03:13:34.585415700
+TC_002,Invalid Password,PASS,Validation working: Invalid credentials,2026-02-22T03:13:46.392863400
+TC_003,Invalid Username,PASS,Validation working: Invalid credentials,2026-02-22T03:13:51.277134300
+TC_004,Empty Fields,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:55233}; goog:processID: 10608; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:55233/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 44a3b6ccc1285c75609303b404d2bf1f | Screenshot: screenshots/TC_004.png,2026-02-22T03:14:08.981504800
+TC_005,Only Username,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:55233}; goog:processID: 10608; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:55233/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 44a3b6ccc1285c75609303b404d2bf1f | Screenshot: screenshots/TC_005.png,2026-02-22T03:14:26.509497100
+TC_006,Special Characters,PASS,Validation working: Invalid credentials,2026-02-22T03:14:30.997366900
+TC_001,Valid Login,PASS,Login successful,2026-02-22T04:49:50.565422
+TC_002,Invalid Password,PASS,Validation working: Invalid credentials,2026-02-22T04:49:59.277254
+TC_003,Invalid Username,PASS,Validation working: Invalid credentials,2026-02-22T04:50:03.297642300
+TC_004,Empty Fields,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:63120}; goog:processID: 16592; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:63120/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: fd1082f68958e2774267d7e113e28ec0 | Screenshot: screenshots/TC_004.png,2026-02-22T04:50:20.905749400
+TC_005,Only Username,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:63120}; goog:processID: 16592; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:63120/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: fd1082f68958e2774267d7e113e28ec0 | Screenshot: screenshots/TC_005.png,2026-02-22T04:50:38.651215
+TC_006,Special Characters,PASS,Validation working: Invalid credentials,2026-02-22T04:50:42.768793300
+TC_001,Valid Login,PASS,Login successful,2026-02-22T09:57:20.522460800
+TC_002,Invalid Password,PASS,Validation working: Invalid credentials,2026-02-22T09:57:30.685742100
+TC_003,Invalid Username,PASS,Validation working: Invalid credentials,2026-02-22T09:57:34.727377800
+TC_004,Empty Fields,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:51984}; goog:processID: 24412; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:51984/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 4e1841d7a017cedcfa98ec5b86ee2d66 | Screenshot: screenshots/TC_004.png,2026-02-22T09:57:52.292411300
+TC_005,Only Username,FAIL,Expected condition failed: waiting for at least one condition to be valid: visibility of element located by By.xpath: //h6[text()='Dashboard'] || visibility of element located by By.xpath: //p[contains(@class;'oxd-alert-content-text')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0'; revision: 'e5a96349ce'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '24.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false; browserName: chrome; browserVersion: 145.0.7632.76; chrome: {chromedriverVersion: 145.0.7632.77 (da516187054a...; userDataDir: C:\Users\Anama\AppData\Loca...}; fedcm:accounts: true; goog:chromeOptions: {debuggerAddress: localhost:51984}; goog:processID: 24412; networkConnectionEnabled: false; pageLoadStrategy: normal; platformName: windows; proxy: Proxy(); se:cdp: ws://localhost:51984/devtoo...; se:cdpVersion: 145.0.7632.76; setWindowRect: true; strictFileInteractability: false; timeouts: {implicit: 0; pageLoad: 300000; script: 30000}; unhandledPromptBehavior: dismiss and notify; webauthn:extension:credBlob: true; webauthn:extension:largeBlob: true; webauthn:extension:minPinLength: true; webauthn:extension:prf: true; webauthn:virtualAuthenticators: true}
+Session ID: 4e1841d7a017cedcfa98ec5b86ee2d66 | Screenshot: screenshots/TC_005.png,2026-02-22T09:58:09.797817800
+TC_006,Special Characters,PASS,Validation working: Invalid credentials,2026-02-22T09:58:13.736267800
